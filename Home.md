@@ -5,8 +5,8 @@ Also at http://neo4jogm.blogspot.ca/
 
 Add a node to the embedded graph db
 
-http://neo4j.us-east-1.elasticbeanstalk.com/FrontController?action=graph
+http://neo4j.ca-central-1.elasticbeanstalk.com/FrontController?action=graph
 
 (bolt enabled) http browser - user:neo4j pass:password
 
-http://neo4j.us-east-1.elasticbeanstalk.com:7575/browser/
+http://neo4j.ca-central-1.elasticbeanstalk.com:7575
